@@ -53,7 +53,7 @@ jobs:
       # npm-only repo: skip pnpm install/pack; publish with already-installed node_modules.
       - name: Publish to npmjs
         id: npmjs
-        uses: dytsou/release/npm-publish@28ca99cf5b84a1cca51ef18a5e7561f9466fe17f # v1.6.0
+        uses: dytsou/release/npm-publish@ca45691cb841ae4c22b0813fea754f0d1dd0eef8 # v1.8.2
         with:
           install-deps: "false"
           verify-pack: "false"
